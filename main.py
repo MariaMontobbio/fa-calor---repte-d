@@ -1,6 +1,17 @@
-def on_forever():
-    if input.temperature() > 22:
-        basic.show_string("calor")
-    else:
-        basic.show_string("fred")
-basic.forever(on_forever)
+function temp_repte4 () {
+    if (input.temperature() > 22) {
+        basic.showString("calor")
+    } else {
+        basic.showString("fred")
+    }
+}
+function despertador_repte5 () {
+    if (input.lightLevel() > 200) {
+        music._playDefaultBackground(music.builtInPlayableMelody(Melodies.Entertainer), music.PlaybackMode.UntilDone)
+    } else if (input.lightLevel() < 50) {
+    	
+    }
+}
+basic.forever(function () {
+    temp_repte4()
+})
